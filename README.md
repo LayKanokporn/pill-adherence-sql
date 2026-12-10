@@ -1,5 +1,7 @@
 # pill-adherence-sql
 
+[![CI](https://github.com/LayKanokporn/pill-adherence-sql/actions/workflows/ci.yml/badge.svg)](https://github.com/LayKanokporn/pill-adherence-sql/actions/workflows/ci.yml) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776ab?logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-SQLite_%2F_PostgreSQL_style-4479a1?logo=sqlite&logoColor=white) ![pytest](https://img.shields.io/badge/tested_with-pytest-0a9edc?logo=pytest&logoColor=white)
+
 The data layer for a pill-dispenser system: which doses were taken, which were
 missed, how many pills are left, and whether the box is stored safely. The SQL
 does the reporting, and small functions guard the dose life cycle.
